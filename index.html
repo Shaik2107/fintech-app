@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Simple App</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 320px;
+    }
+
+    h1 {
+      margin-bottom: 1rem;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    button {
+      background: #4facfe;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0077ff;
+    }
+
+    .output {
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome 👋</h1>
+    <p>Enter your name:</p>
+    <input type="text" id="nameInput" placeholder="Your name" />
+    <button onclick="greetUser()">Submit</button>
+    <div class="output" id="output"></div>
+  </div>
+
+  <script>
+    function greetUser() {
+      const name = document.getElementById('nameInput').value;
+      const output = document.getElementById('output');
+
+      if (name.trim() === "") {
+        output.textContent = "Please enter your name.";
+      } else {
+        output.textContent = `Hello, ${name}! Welcome to the app 🚀`;
+      }
+    }
+  </script>
+</body>
+</html>
